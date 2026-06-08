@@ -1,0 +1,40 @@
+{
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "rpg-manager-unaerp",
+          "appId": "1:70222108163:android:7faef31c9401e08d8c6036",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "rpg-manager-unaerp",
+          "configurations": {
+            "android": "1:70222108163:android:7faef31c9401e08d8c6036",
+            "ios": "1:70222108163:ios:706bdcc1589a1d2d8c6036",
+            "web": "1:70222108163:web:05df1b5c33bf452a8c6036"
+          }
+        }
+      }
+    }
+  }
+}

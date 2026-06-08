@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "70222108163",
+    "project_id": "rpg-manager-unaerp",
+    "storage_bucket": "rpg-manager-unaerp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70222108163:android:7faef31c9401e08d8c6036",
+        "android_client_info": {
+          "package_name": "com.example.rpg_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbfUbWICDsHNEAaCczCTASICL5yeO4hEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
